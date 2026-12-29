@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Setup help, common questions, and developer contact for Watch Soul.">
+  <title>Watch Soul Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101113;
+      --panel: #191b1f;
+      --text: #f3f3f3;
+      --muted: #c4c7cf;
+      --border: #383c44;
+      --link: #c5ddff;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); line-height: 1.75; }
+    main, footer { width: min(100% - 2rem, 43rem); margin-inline: auto; }
+    header { padding: clamp(2.75rem, 9vw, 6rem) 0 2.25rem; }
+    .brand { color: var(--link); letter-spacing: .04em; font-size: .94rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4.2rem); letter-spacing: -.06em; line-height: 1.12; margin-block: .55rem .8rem; }
+    h2 { font-size: 1.25rem; margin-bottom: .85rem; }
+    p { color: var(--muted); }
+    a { color: var(--link); text-underline-offset: .21em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; }
+    section { margin-bottom: 2.5rem; }
+    details { border-top: 1px solid var(--border); padding: .95rem 0; }
+    details:last-child { border-bottom: 1px solid var(--border); }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { margin-top: .55rem; }
+    .contact { padding: clamp(1rem, 4vw, 1.5rem); background: var(--panel); border: 1px solid var(--border); border-radius: 16px; }
+    .contact p + p { margin-top: .65rem; }
+    footer { border-top: 1px solid var(--border); padding-block: 1rem 2rem; }
+    @media (forced-colors: active) { .contact, details, footer { border-color: CanvasText; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Watch Soul</p>
+      <h1>Support</h1>
+    </header>
+    <section aria-labelledby="faq">
+      <h2 id="faq">Common questions</h2>
+      <details open>
+        <summary>How do I start on Apple Watch?</summary>
+        <p>Open Watch Soul on your watch. Tap or stroke the screen, or turn the Digital Crown to see how it responds. Touch and hold near the top center for about 1.5 seconds to open Quick Settings. Choose a personality, change the glow, or start a mini-game.</p>
+      </details>
+      <details>
+        <summary>Why can't I find the app or sync my settings?</summary>
+        <p>Watch Soul requires iOS 18 or later and watchOS 11 or later. Check that your Apple Watch is paired with your iPhone. Find Watch Soul in the Watch app on iPhone and install it if offered. Bring the devices close together, open Watch Soul on both, and tap Sync on iPhone.</p>
+      </details>
+      <details>
+        <summary>How do I add a complication?</summary>
+        <p>Touch and hold your current watch face, tap Edit, then open its complications editor. Choose a compatible slot and select Watch Soul. Circular, corner, rectangular, and inline options are available on compatible faces.</p>
+      </details>
+      <details>
+        <summary>Why does my watch return to the clock?</summary>
+        <p>On Apple Watch, open Settings → General → Return to Clock and choose Watch Soul to see the available options. A Watch Soul complication can also bring you back to the app.</p>
+      </details>
+      <details>
+        <summary>How do I save a Soul Card?</summary>
+        <p>In Watch Soul on iPhone, tap Create My Soul Card, then Share or Save Poster. Use the system share sheet to save the 1080 × 1440 PNG to Files or share it with a recipient you choose.</p>
+      </details>
+      <details>
+        <summary>How do I turn off Health &amp; Rhythm Empathy?</summary>
+        <p>This feature is off by default. Use Quick Settings on the watch to turn it off at any time. You can also review or withdraw permissions in Apple's privacy settings. The app reads and processes these data on the watch with your permission. The app does not upload them or provide medical advice or diagnosis.</p>
+      </details>
+    </section>
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">Contact the developer</h2>
+      <p><a href="mailto:koiiiwithnana@gmail.com?subject=Watch%20Soul%20Support">koiiiwithnana@gmail.com</a></p>
+      <p>Please include your device model, OS version, and the steps that led to the issue. Remove personal details from screenshots and keep health records and API keys out of your email.</p>
+    </section>
+  </main>
+  <footer><a href="https://nanawakeinworld-cmd.github.io/watch-soul-privacy/">Privacy Policy</a></footer>
+</body>
+</html>
