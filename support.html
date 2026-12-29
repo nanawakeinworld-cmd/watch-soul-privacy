@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Watch Soul 的中文使用帮助、常见问题和开发者联系方式。">
+  <title>Watch Soul · 使用帮助</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101113;
+      --panel: #191b1f;
+      --text: #f3f3f3;
+      --muted: #c4c7cf;
+      --border: #383c44;
+      --link: #c5ddff;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); line-height: 1.75; }
+    main, footer { width: min(100% - 2rem, 43rem); margin-inline: auto; }
+    header { padding: clamp(2.75rem, 9vw, 6rem) 0 2.25rem; }
+    .brand { color: var(--link); letter-spacing: .04em; font-size: .94rem; }
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2.4rem, 8vw, 4.2rem); letter-spacing: -.06em; line-height: 1.12; margin-block: .55rem .8rem; }
+    h2 { font-size: 1.25rem; margin-bottom: .85rem; }
+    p { color: var(--muted); }
+    a { color: var(--link); text-underline-offset: .21em; overflow-wrap: anywhere; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; }
+    section { margin-bottom: 2.5rem; }
+    details { border-top: 1px solid var(--border); padding: .95rem 0; }
+    details:last-child { border-bottom: 1px solid var(--border); }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { margin-top: .55rem; }
+    .contact { padding: clamp(1rem, 4vw, 1.5rem); background: var(--panel); border: 1px solid var(--border); border-radius: 16px; }
+    .contact p + p { margin-top: .65rem; }
+    footer { border-top: 1px solid var(--border); padding-block: 1rem 2rem; }
+    @media (forced-colors: active) { .contact, details, footer { border-color: CanvasText; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Watch Soul</p>
+      <h1>使用帮助</h1>
+      <p>安装、手表互动、表盘组件和灵魂名片。</p>
+    </header>
+
+    <section aria-labelledby="faq">
+      <h2 id="faq">常见问题</h2>
+
+      <details open>
+        <summary>怎么在手表上开始玩？</summary>
+        <p>在 Apple Watch 上打开 Watch Soul。轻点或轻抚屏幕，也可以转动数码表冠。长按屏幕顶部中央约 1.5 秒，可打开快捷设置，调整性格和光晕，或进入小游戏。</p>
+      </details>
+
+      <details>
+        <summary>手表上找不到应用，或者设置没有同步？</summary>
+        <p>Watch Soul 需要 iOS 18 或更新版本及 watchOS 11 或更新版本。确认手表已与 iPhone 配对。在 iPhone 的「Watch」应用中查找 Watch Soul，若显示安装选项，先完成安装。把两台设备放近，分别打开 Watch Soul，再在 iPhone 上点「同步」。</p>
+      </details>
+
+      <details>
+        <summary>怎么添加表盘组件？</summary>
+        <p>长按当前表盘，进入编辑并打开组件页面。选择一个兼容位置，然后选 Watch Soul。应用提供圆形、边角、矩形和行内组件，可用位置随表盘而异。</p>
+      </details>
+
+      <details>
+        <summary>抬腕时为什么回到了时钟？</summary>
+        <p>Apple Watch 会按系统设置返回时钟。在手表的「设置 → 通用 → 返回时钟」中选择 Watch Soul，即可查看系统提供的停留时长。你也可以从已经添加的表盘组件再次打开应用。</p>
+      </details>
+
+      <details>
+        <summary>怎么保存灵魂名片？</summary>
+        <p>打开 iPhone 上的 Watch Soul，点「生成我的电子灵魂名片」，再点「一键分享或保存海报」。分享菜单可将 1080 × 1440 PNG 保存到「文件」，也可发送给你选定的人。</p>
+      </details>
+
+      <details>
+        <summary>怎么关闭健康与生活共生？</summary>
+        <p>该功能默认关闭。可在 Watch Soul 的快捷设置中关闭「健康与生活共生」，也可以在 Apple 的隐私设置中撤回相应授权。健康与活动数据留在手表上。有关权限和数据使用的详情，请查看<a href="https://nanawakeinworld-cmd.github.io/watch-soul-privacy/">隐私政策</a>。</p>
+      </details>
+    </section>
+
+    <section class="contact" aria-labelledby="contact">
+      <h2 id="contact">联系开发者</h2>
+      <p><a href="mailto:koiiiwithnana@gmail.com?subject=Watch%20Soul%20%E4%BD%BF%E7%94%A8%E5%8F%8D%E9%A6%88">koiiiwithnana@gmail.com</a></p>
+      <p>来信可附设备型号、系统版本和操作步骤。若附截图，请先遮住个人资料，邮件中也请避免发送健康记录或 API 密钥。</p>
+    </section>
+  </main>
+
+  <footer><a href="https://nanawakeinworld-cmd.github.io/watch-soul-privacy/">隐私政策 / Privacy Policy</a></footer>
+</body>
+</html>
